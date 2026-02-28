@@ -1,0 +1,4 @@
+id,user_id,name,employee_id,type,time,date,timestamp
+1,7,johanes,123,masuk,17:27:33,2026-02-26,2026-02-26 17:27:33
+2,7,johanes,123,pulang,17:28:02,2026-02-26,2026-02-26 17:28:02
+3,8,johanes kelvin ge'e,123456,masuk,17:44:52,2026-02-26,2026-02-26 17:44:52
